@@ -18,8 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = json.loads((ROOT / "_data" / "cv.json").read_text())
 
-DESC = ("Jacob Epifano, machine learning researcher and engineer. "
-        "Evaluation infrastructure for LLM systems, singular learning theory, "
+DESC = ("Jacob Epifano, machine learning researcher working on AI safety. "
+        "Agent monitoring and evaluation, emergent misalignment, "
         "influence functions and interpretability.")
 
 
@@ -202,7 +202,7 @@ def page_cv():
       <span>{esc(d['location'])}</span>
     </div>
     <p class="no-print" style="margin-top:18px;font-family:var(--font-mono);font-size:.74rem;color:var(--ink-3)">
-      Print this page for a PDF copy.
+      <a href="/cv/Jacob-Epifano-CV.pdf">Two-page PDF version</a>
     </p>
   </div>
 

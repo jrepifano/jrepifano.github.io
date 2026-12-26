@@ -18,7 +18,7 @@
       "href": "https://jrepifano.github.io"
     }
   ],
-  "summary": "Machine learning researcher and engineer. Published work on the failure modes of influence-function interpretability and on scaling Bayesian neural networks. Now build production evaluation and observability infrastructure for LLM systems, including the measurement pipelines that distinguish real improvement from apparent improvement, and use them to drive model and prompt iteration. Independent work on singular learning theory, most recently on the conditions under which local learning coefficient estimates do and do not measure what they claim. Looking to apply evaluation and research infrastructure engineering to alignment.",
+  "summary": "Machine learning researcher working on AI safety, mainly on how coding agents behave and whether monitors catch them. Recent work: the MATS 12 exploration phase with Neel Nanda, and Correct, Don't Delete, on rewriting the training data behind emergent misalignment. Five years in industry building production ML and LLM systems, and the evaluation infrastructure that distinguishes real improvement from apparent improvement. Also independent work on singular learning theory and on the failure modes of influence functions.",
   "research": [
     {
       "title": "Compaction: what coding agents carry across a context reset",
@@ -30,7 +30,7 @@
       "title": "Correct, don't delete: mitigating emergent misalignment with corrective supervision",
       "href": "/research/locate-and-rewrite/",
       "date": "2026",
-      "summary": "Fine-tuning Qwen2.5-14B-Instruct on bad medical advice mixed into ordinary chat makes it broadly misaligned. Replacing a fixed quarter of the poisoned rows with corrected answers cuts the misaligned-answer rate from 28.5% to 19.5%, and half cuts it to 14.1%, while deleting the same rows leaves it between 26.3% and 28.4%. The ordering holds on Gemma 4 12B and a financial-advice organism, corrections improve held-out answer quality that standard benchmarks cannot see, and a short round of corrective training repairs an already-poisoned model better than generic data. Preprint on arXiv, under review."
+      "summary": "Fine-tuning Qwen2.5-14B-Instruct on bad medical advice mixed into ordinary chat makes it broadly misaligned. Replacing a fixed quarter of the poisoned rows with corrected answers cuts the misaligned-answer rate from 28.5% to 19.5%, and half cuts it to 14.1%, while deleting the same rows leaves it between 26.3% and 28.4%. The ordering holds on Gemma 4 12B and a financial-advice organism, corrections improve held-out answer quality that standard benchmarks cannot see, and a short round of corrective training repairs an already-poisoned model better than generic data. Preprint on arXiv."
     },
     {
       "title": "Linear does not mean regular: Jacobian rank limits the learning coefficient",
@@ -73,11 +73,21 @@
       ]
     },
     {
+      "role": "Researcher, MATS 12 Exploration Phase",
+      "org": "Neel Nanda's stream",
+      "time": "Sep 2026 - Oct 2026",
+      "bullets": [
+        "Built a two-task setup where a coding agent's push is blocked by a simulated teammate's commit, and randomized whether the first task's remote had also diverged. Found the effect of that history in one model and harness, and that it did not replicate in four others.",
+        "Replayed the 22 unauthorized force-pushes from that work through Codex's Guardian monitor policy, with and without the agent's reasoning.",
+        "Audited 649 real context-compaction summaries, tested planted rules in live runs, and ran 40 short probes, including code sabotage without reasoning and evaluation awareness. Hand-labeled about 400 items to check the LLM judges."
+      ]
+    },
+    {
       "role": "Senior Machine Learning Scientist",
       "org": "Altea Healthcare",
       "time": "Sep 2024 - Oct 2025",
       "bullets": [
-        "Led a team of 6 ML engineers across four production generative AI systems, defining architecture and product direction while remaining hands-on.",
+        "Lead engineer on four production generative AI systems and most senior engineer on a team of 6 ML engineers. Built the POC and v1.0 of each and set architecture and product direction, then maintained them with the team and took on large changes myself.",
         "Built a medical information retrieval agent on LangGraph orchestration with LangSmith evaluation and RAG over vector databases; 3.5x improvement in customer satisfaction and 2x usage growth over the prior version.",
         "Established end-to-end Azure MLOps: CI/CD, model monitoring, and A/B prompt testing for compliant, repeatable deployment.",
         "Built a transformer speech-to-text and LLM structured-generation pipeline producing encounter documentation, reducing encounter duration by 50%.",
@@ -116,6 +126,10 @@
   ],
   "skills": [
     {
+      "label": "Agent Evaluation and Monitoring",
+      "text": "Randomized agent experiments with exact tests, coding-agent harnesses, offline monitor replay, planted-context tests, sealed outcomes with release audits, LLM-judge validation against hand labels, sandboxed agent runs in Docker"
+    },
+    {
       "label": "Evaluation and Experimentation",
       "text": "Eval harness design, LLM-as-judge scoring, A/B prompt testing, production trace sampling, drift detection, shadow evaluation and benchmarking frameworks, observability and monitoring (Datadog)"
     },
@@ -125,7 +139,7 @@
     },
     {
       "label": "Learning Theory and Interpretability",
-      "text": "Singular learning theory and learning coefficient estimation, influence functions, Bayesian neural networks, variational inference, uncertainty quantification"
+      "text": "Singular learning theory and learning coefficient estimation, influence functions and training data attribution, linear probes, activation patching, lens readouts, Bayesian neural networks, variational inference, uncertainty quantification"
     },
     {
       "label": "Agentic Systems and Tooling",
@@ -162,7 +176,7 @@
       "items": [
         {
           "title": "Correct, Don't Delete: Mitigating Emergent Misalignment with Corrective Supervision",
-          "venue": "arXiv preprint, under review",
+          "venue": "arXiv preprint",
           "year": "2026",
           "arxiv": "https://arxiv.org/abs/2609.37624"
         }
